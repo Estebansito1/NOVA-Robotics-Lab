@@ -3,9 +3,13 @@
 
 NOVA is a personal robotics project exploring the architecture of a desktop AI companion through an interactive 3D concept prototype.
 
-[**Launch the interactive demo**](https://estebansito1.github.io/NOVA-Robotics-Lab/)
+## Interactive Demos
 
-[![NOVA interactive 3D concept preview](nova-preview.jpg)](https://estebansito1.github.io/NOVA-Robotics-Lab/)
+[**Launch NOVA Virtual Robotics Lab (v0.2)**](https://estebansito1.github.io/NOVA-Robotics-Lab/virtual.html)
+
+[Original 3D Concept (v0.1)](https://estebansito1.github.io/NOVA-Robotics-Lab/)
+
+[![NOVA Robotics Lab](nova-preview.jpg)](https://estebansito1.github.io/NOVA-Robotics-Lab/virtual.html)
 
 ## Interactive features
 
