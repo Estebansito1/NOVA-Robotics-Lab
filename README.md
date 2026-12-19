@@ -1,7 +1,5 @@
 # NOVA-Robotics-Lab
 
-NOVA Robotics Lab
-
 NOVA is a personal robotics project exploring the architecture of a desktop AI companion through an interactive 3D concept prototype.
 
 Launch the interactive demo
