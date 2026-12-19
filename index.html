@@ -8,13 +8,16 @@
 html{scroll-behavior:smooth}.layout{grid-template-columns:minmax(0,1fr) 365px;align-items:start}.labnav{grid-column:1/-1;display:flex;gap:5px;flex-wrap:wrap;padding:6px;background:#131c24;border:1px solid var(--line);border-radius:10px}.labnav button{flex:1;min-width:123px;background:none;border:1px solid transparent;padding:11px 12px;border-radius:7px;font-size:13px;color:var(--muted)}.labnav button[aria-selected=true]{color:var(--accent);background:#244442;border-color:#426e66}.labnav button:focus-visible{outline:2px solid var(--accent)}.lab-side{min-width:0;min-height:260px}.lab-side [hidden]{display:none!important}.inspector{padding:18px 15px}.inspector h3{font-size:13px;margin:0 0 10px;color:#c4d1d9}.inspector label{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin:0 0 5px}.inspector input[type=range]{width:100%;accent-color:var(--accent);margin:0 0 20px}.live-strip{padding:15px 16px;border-top:1px solid var(--line);background:#111a21}.live-strip h2{font-size:14px;margin:0}.targetpad{height:235px;margin-top:8px}.diagline{display:flex;flex-direction:column;gap:4px;border-top:1px solid var(--line);font-size:12px;padding:13px 0;margin-top:6px}.diagline span{color:var(--muted)}.diagline strong{font-weight:600}.ai-inspector .flowhead{align-items:flex-start;flex-direction:column}.ai-inspector .diagram{flex-direction:column;align-items:stretch;gap:6px}.ai-inspector .arr{text-align:center;transform:rotate(90deg);line-height:18px}.ai-inspector .node{min-height:54px}.ai-inspector .flowhead h2{font-size:16px}.side button:disabled,.workspace button:disabled,.inspector input:disabled{opacity:.45;cursor:not-allowed}.labnav button:hover{border-color:#426e66}.scene{height:470px}@media(max-width:800px){.layout{grid-template-columns:1fr}.scene{height:355px}.labnav button{min-width:95px;padding:8px;font-size:12px}.lab-side{min-height:0}.targetpad{height:180px}}
 
 .vision-actions{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}.vision-actions button{padding:9px 12px;border-radius:7px;border:1px solid #426e66;background:#254542;color:var(--accent);font-size:12px}.vision-actions button.stop{border-color:#63514a;background:#2d2525;color:#eab99b}.vision-actions button:disabled{opacity:.45;cursor:not-allowed}.camstatus{color:var(--muted);font-size:12px;line-height:1.5;margin:0 0 10px;min-height:18px}.cam-stage{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:8px;background:#0b1017;border:1px solid var(--line)}.cam-stage video,.cam-stage canvas{position:absolute;width:100%;height:100%;inset:0;object-fit:contain}.cam-stage video{transform:scaleX(-1)}.cam-stage canvas{pointer-events:none}.camstats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:10px 0}.camstats div{padding:8px;background:#0f161d;border:1px solid var(--line);border-radius:7px}.camstats span{font-size:10px;color:var(--muted);display:block}.camstats b{font-size:14px;font-variant-numeric:tabular-nums;display:block;margin-top:4px}.vision-privacy{font-size:11px;color:var(--muted);line-height:1.55;margin:12px 0 0}.inspector [hidden]{display:none!important}
+
+.voice-actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.voice-actions button,.voice-send{padding:9px 12px;border-radius:7px;border:1px solid #426e66;background:#254542;color:var(--accent);font-size:12px}.voice-actions button.stop{border-color:#63514a;background:#2d2525;color:#eab99b}.voice-actions button:disabled{opacity:.45;cursor:not-allowed}.voice-state{display:flex;align-items:center;gap:7px;font-size:12px;color:var(--muted)}.voice-state .mic-dot{width:8px;height:8px;background:#8495a3;border-radius:50%}.voice-state.listening .mic-dot{background:#77e9d9;box-shadow:0 0 8px #77e9d9}.voice-state.error .mic-dot{background:#ed9885}.voice-transcript{font-size:13px;border:1px solid var(--line);border-radius:8px;padding:11px;background:#10181e;line-height:1.5;margin-top:12px;overflow-wrap:anywhere}.voice-transcript span{display:block;color:var(--muted);font-size:10px;margin-bottom:5px}.voice-transcript p{margin:0}.voice-reply{border-left:3px solid #77e9d9;background:#172b2e;padding:11px 12px;margin:10px 0 14px;border-radius:5px;font-size:13px;line-height:1.5;overflow-wrap:anywhere}.voice-reply small{display:block;color:var(--accent);font-size:10px;margin-bottom:5px}.voice-form{display:flex;gap:6px;margin:7px 0 14px}.voice-form input{background:#10181e;color:var(--text);border:1px solid var(--line);border-radius:7px;padding:8px;min-width:0;flex:1;font-size:12px}.voice-samples{display:flex;gap:6px;flex-wrap:wrap}.voice-samples button{padding:6px 9px;font-size:11px;border:1px solid var(--line);border-radius:7px;background:#17242d;color:var(--text)}.voice-samples button:hover{border-color:var(--accent)}.inspector .speak-check{display:flex;justify-content:flex-start;align-items:center;gap:7px;margin-top:14px}.voice-status-note{font-size:11px;line-height:1.5;color:var(--muted);margin:12px 0 0}
 </style></head><body>
-<header><div class="brand"><span class="mark"></span><div><strong>NOVA</strong><small>ROBOTICS SYSTEMS LAB</small></div></div><div class="status"><span class="dot"></span> Virtual prototype · v0.4</div></header>
-<main class="layout"><div class="intro"><div><h1>Inside NOVA.</h1><p>Explore NOVA, test virtual hardware, and guide its head with live camera input.</p></div></div>
+<header><div class="brand"><span class="mark"></span><div><strong>NOVA</strong><small>ROBOTICS SYSTEMS LAB</small></div></div><div class="status"><span class="dot"></span> Virtual prototype · v0.5</div></header>
+<main class="layout"><div class="intro"><div><h1>Inside NOVA.</h1><p>Explore NOVA, test virtual hardware, and guide its head with camera or voice input.</p></div></div>
 <nav class="labnav" aria-label="NOVA lab sections" role="tablist">
 <button role="tab" id="tab-architecture" aria-controls="architecture-panel" aria-selected="true" data-panel="architecture">3D architecture</button>
 <button role="tab" id="tab-motion" aria-controls="motion-panel" aria-selected="false" data-panel="motion" tabindex="-1">Motion control</button>
 <button role="tab" id="tab-vision" aria-controls="vision-panel" aria-selected="false" data-panel="vision" tabindex="-1">Computer vision</button>
+<button role="tab" id="tab-voice" aria-controls="voice-panel" aria-selected="false" data-panel="voice" tabindex="-1">Voice interaction</button>
 <button role="tab" id="tab-ai" aria-controls="ai-panel" aria-selected="false" data-panel="ai" tabindex="-1">AI processing</button>
 <button role="tab" id="tab-diagnostics" aria-controls="diagnostics-panel" aria-selected="false" data-panel="diagnostics" tabindex="-1">Diagnostics</button>
 </nav><section class="workspace" aria-label="Interactive robot visualization"><div class="toolbar"><div class="seg" id="views"><button data-view="assembled" class="active">Assembled</button><button data-view="cutaway">Cutaway</button><button data-view="exploded">Exploded</button></div><button class="action" id="reset">↺ Reset view</button></div><div class="scene" id="scene"><div class="tag" id="viewtag">3D CONCEPT / ASSEMBLED</div><div class="labels" id="labels"></div><div class="hint">Drag to orbit · Scroll or pinch to zoom</div><div class="zoom"><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button></div><div id="error">This browser could not start WebGL. Try opening in a browser with hardware acceleration enabled.</div></div><div class="controls"><label><input id="labelToggle" type="checkbox"> Part labels</label><label><input id="dataToggle" type="checkbox" checked> Data flow (internal views)</label><label><input id="spinToggle" type="checkbox"> Auto rotate</label><span class="sep"></span><button class="action" id="motion">Sweep demo</button></div>
@@ -25,6 +28,14 @@ html{scroll-behavior:smooth}.layout{grid-template-columns:minmax(0,1fr) 365px;al
 <section id="motion-panel" role="tabpanel" aria-labelledby="tab-motion" hidden><div class="side-head"><h2>Virtual hardware · Motion control</h2></div><div class="inspector"><h3>Manual servo commands</h3><label for="panInput">Pan <output id="panCmd">0°</output></label><input id="panInput" type="range" min="-60" max="60" value="0" step="1"><label for="tiltInput">Tilt <output id="tiltCmd">0°</output></label><input id="tiltInput" type="range" min="-25" max="25" value="0" step="1"><label for="speedInput">Servo rate <output id="speedRead">90°/s</output></label><input id="speedInput" type="range" min="15" max="180" step="15" value="90"><div class="simbuttons"><button id="centerHead">Center head</button></div>
 <p class="simnote">Pan and tilt setpoints travel to an illustrative, software-simulated ESP32 controller. Speed limits the rate of change of each axis.</p></div></section>
 <section id="vision-panel" role="tabpanel" aria-labelledby="tab-vision" hidden><div class="side-head"><h2>Computer vision</h2></div><div class="inspector"><div class="vision-actions"><button id="startCamera">Start face tracking</button><button id="stopCamera" class="stop" disabled>Stop camera</button></div><p id="cameraStatus" class="camstatus" role="status">Camera off · simulated target ready.</p><div id="cameraLive" hidden><div class="cam-stage" id="cameraStage"><video id="cameraFeed" autoplay muted playsinline></video><canvas id="faceOverlay" aria-label="Face detection overlay"></canvas></div><div class="camstats"><div><span>Face confidence</span><b id="faceConfidence">—</b></div><div><span>Inference latency</span><b id="detectLatency">—</b></div></div></div><div id="virtualTarget"><h3>Simulated target — click or drag</h3><div class="targetpad" id="targetPad" role="group" tabindex="0" aria-label="Virtual target. Use arrow keys to move target."><span class="targetdot" id="targetDot"></span><span class="actualdot" id="actualDot"></span></div><div class="simlegend"><span>○ Target command</span><span>● Actual virtual servo</span></div><p class="simnote">Move the target to command the robot head. Teal is the setpoint; amber is simulated feedback.</p></div><p class="vision-privacy">Camera access requires your permission. Face detection runs in this browser via MediaPipe; the app does not record or upload your video. The model and runtime load from external servers. Camera stops when you leave this tab or hide the page. Webcam angles are illustrative, not calibrated.</p></div></section>
+<section id="voice-panel" role="tabpanel" aria-labelledby="tab-voice" hidden><div class="side-head"><h2>Voice interaction</h2></div><div class="inspector">
+<div id="voiceState" class="voice-state" role="status"><span class="mic-dot"></span><span id="voiceStatus">Microphone off · ready for a command.</span></div>
+<div class="voice-actions"><button id="startVoice">Speak command</button><button id="cancelVoice" class="stop" disabled>Cancel</button></div>
+<div class="voice-transcript"><span>YOU SAID</span><p id="voiceTranscript">—</p></div>
+<div class="voice-reply" aria-live="polite"><small>NOVA</small><span id="voiceResponse">Ready. Try “NOVA, look left.”</span></div>
+<label for="typedVoice">Type a command instead</label><form class="voice-form" id="voiceForm"><input id="typedVoice" type="text" maxlength="160" placeholder="NOVA, center your head" autocomplete="off"><button type="submit" class="voice-send">Send</button></form>
+<h3>Supported commands</h3><div class="voice-samples"><button data-command="Look left">Look left</button><button data-command="Look right">Look right</button><button data-command="Look up">Look up</button><button data-command="Look down">Look down</button><button data-command="Center your head">Center head</button><button data-command="Start sweep">Start sweep</button><button data-command="Stop movement">Stop movement</button><button data-command="System status">System status</button><button data-command="Hello NOVA">Hello</button></div>
+<label class="speak-check"><input type="checkbox" id="speakReplies" checked> Speak NOVA's responses</label><p class="voice-status-note">This is a fixed-command assistant, not a general conversational AI. Microphone access starts only when you choose Speak command. Browser speech recognition can send audio to a remote speech service; typed commands do not use the microphone. NOVA does not save transcripts or audio. Voice listening stops after one command or when leaving this tab.</p></div></section>
 <section id="ai-panel" role="tabpanel" aria-labelledby="tab-ai" hidden><div class="inspector ai-inspector"><div class="flowhead"><h2>AI processing architecture</h2><div class="seg" id="modes"><button data-mode="local" class="active">Local AI</button><button data-mode="hybrid">Hybrid AI</button></div></div><div class="diagram" id="diagram"></div><p class="foot" id="flowNote"></p><p class="simnote">This diagram describes a planned architecture. The webcam face detector runs locally on this computer. The proposed Jetson and cloud assistant pathways remain conceptual.</p></div></section>
 <section id="diagnostics-panel" role="tabpanel" aria-labelledby="tab-diagnostics" hidden><div class="side-head"><h2>System diagnostics</h2></div><div class="inspector"><h3>Virtual ESP32 communication</h3><p class="simnote">Disconnect the simulated link while the head is moving. The virtual servos hold their last position. Reconnect to enable new commands.</p><div class="simbuttons"><button id="linkToggle">Disconnect virtual link</button></div><div class="diagline"><span>Command range</span><strong>Pan ±60° · Tilt ±25°</strong></div><div class="diagline"><span>Hardware connected</span><strong>No · Software simulation</strong></div><div class="diagline"><span>Feedback</span><strong>Simulated angle and error</strong></div><p class="simnote">Connection testing here does not validate a physical robot's fail-safe behavior.</p></div></section></aside>
 </main>
@@ -48,8 +59,9 @@ const parts=[
 ];
 const $=id=>document.getElementById(id), sceneEl=$('scene');
 const cameraSession={active:false,generation:0,stream:null,detector:null,raf:0};
+const voiceSession={recognition:null,active:false,token:0};
 const labTabs=[...document.querySelectorAll('[data-panel]')];
-function openPanel(name){if(name!=='vision' && cameraSession.active)stopCamera('Camera off · simulated target ready.');for(const b of labTabs){const on=b.dataset.panel===name;b.setAttribute('aria-selected',String(on));b.tabIndex=on?0:-1;$(b.dataset.panel+'-panel').hidden=!on;}}
+function openPanel(name){if(name!=='voice')stopVoice('Microphone off · ready for a command.',true);if(name!=='vision' && cameraSession.active)stopCamera('Camera off · simulated target ready.');for(const b of labTabs){const on=b.dataset.panel===name;b.setAttribute('aria-selected',String(on));b.tabIndex=on?0:-1;$(b.dataset.panel+'-panel').hidden=!on;}}
 labTabs.forEach((b,i)=>{b.onclick=()=>openPanel(b.dataset.panel);b.onkeydown=e=>{let n=e.key==='ArrowRight'?(i+1)%labTabs.length:e.key==='ArrowLeft'?(i+labTabs.length-1)%labTabs.length:e.key==='Home'?0:e.key==='End'?labTabs.length-1:null;if(n!==null){e.preventDefault();labTabs[n].focus();openPanel(labTabs[n].dataset.panel);}}});
 
 let selected='jetson', view='assembled', mode='local', play=false, spin=false, showData=true, showLabels=false;
@@ -169,6 +181,89 @@ async function startCamera(){
 $('startCamera').onclick=startCamera;$('stopCamera').onclick=()=>stopCamera();
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&cameraSession.active)stopCamera('Camera stopped because the page was hidden.');});
 window.addEventListener('pagehide',()=>{if(cameraSession.active)stopCamera();});
+
+// Voice commands are deterministic and share the existing virtual controller.
+const SpeechRecognitionClass=window.SpeechRecognition||window.webkitSpeechRecognition;
+function voiceStatus(message,state=''){ $('voiceStatus').textContent=message;$('voiceState').classList.toggle('listening',state==='listening');$('voiceState').classList.toggle('error',state==='error'); }
+function voiceControls(on){$('startVoice').disabled=on||!SpeechRecognitionClass;$('cancelVoice').disabled=!on;}
+function stopVoice(message='Microphone off · ready for a command.',quiet=false){
+ voiceSession.token++;voiceSession.active=false;
+ const recognition=voiceSession.recognition;voiceSession.recognition=null;
+ if(recognition)try{recognition.abort()}catch(e){console.warn('Speech cleanup:',e);}
+ if(window.speechSynthesis)window.speechSynthesis.cancel();
+ voiceControls(false);if(!quiet||recognition)voiceStatus(message);
+}
+function sayReply(text){
+ if(!$('speakReplies').checked||!window.speechSynthesis||!window.SpeechSynthesisUtterance)return;
+ try{
+  window.speechSynthesis.cancel();
+  const msg=new SpeechSynthesisUtterance(text);msg.lang='en-US';msg.rate=1.0;msg.pitch=1.0;
+  const local=window.speechSynthesis.getVoices().find(v=>v.localService&&v.lang.startsWith('en-US'));
+  if(local)msg.voice=local;window.speechSynthesis.speak(msg);
+ }catch(e){console.warn('Speech synthesis unavailable',e);}
+}
+function parseVoice(text){
+ const words=String(text).toLowerCase().replace(/[^a-z0-9\s]/g,' ').replace(/\s+/g,' ').trim()
+ .replace(/^(hey |hi |ok |okay )?nova\b\s*/,'').replace(/^please\s+/,'').replace(/\s+please$/,'');
+ const exact={
+  'look left':'left','turn left':'left','move left':'left',
+  'look right':'right','turn right':'right','move right':'right',
+  'look up':'up','tilt up':'up','move up':'up',
+  'look down':'down','tilt down':'down','move down':'down',
+  'center':'center','centre':'center','center head':'center','centre head':'center','center your head':'center','centre your head':'center','look straight':'center','look forward':'center',
+  'start sweep':'sweep','sweep':'sweep','scan':'sweep','start scanning':'sweep',
+  'stop':'stop','freeze':'stop','hold position':'stop','stop movement':'stop','stop sweep':'stop','stop scanning':'stop',
+  'status':'status','system status':'status','report status':'status','what is your status':'status',
+  'hello':'hello','hello nova':'hello','hi':'hello','hi nova':'hello','hey nova':'hello',
+  'help':'help','what can you do':'help','commands':'help'
+ };
+ return Object.prototype.hasOwnProperty.call(exact,words)?exact[words]:null;
+}
+function executeVoice(text){
+ const action=parseVoice(text);
+ if(action==='status')return 'Virtual link '+(sim.online?'online':'offline')+'. Pan '+Math.round(sim.pan)+' degrees, tilt '+Math.round(sim.tilt)+' degrees. Physical hardware is not connected.';
+ if(action==='hello')return 'Hello. I am NOVA. Ready for your command.';
+ if(action==='help')return 'Try look left, look right, look up, look down, center your head, start sweep, stop movement, or system status.';
+ if(!action)return 'I did not recognize that command. Try one of the supported commands below.';
+ if(!sim.online)return 'The virtual link is offline. Reconnect it in Diagnostics to move my head.';
+ switch(action){
+  case 'left':manual(-45,sim.goalTilt);return 'Looking left.';
+  case 'right':manual(45,sim.goalTilt);return 'Looking right.';
+  case 'up':manual(sim.goalPan,20);return 'Looking up.';
+  case 'down':manual(sim.goalPan,-20);return 'Looking down.';
+  case 'center':manual(0,0);return 'Centering my head.';
+  case 'sweep':sweep(true);return 'Starting a virtual motion sweep.';
+  case 'stop':sweep(false);holdHead();return 'Motion stopped. Holding position.';
+ }
+}
+function respondToCommand(text){
+ const clean=String(text).trim().slice(0,160);if(!clean)return;
+ $('voiceTranscript').textContent=clean;
+ const response=executeVoice(clean);$('voiceResponse').textContent=response;sayReply(response);
+}
+function submitCommand(text){stopVoice();respondToCommand(text);}
+function startVoice(){
+ if(voiceSession.active)return;
+ if(!SpeechRecognitionClass){voiceStatus('Speech recognition is unavailable here. Try Chrome or type a command.','error');return;}
+ if(!window.isSecureContext){voiceStatus('Microphone requires a secure HTTPS page. Type a command instead.','error');return;}
+ if(window.speechSynthesis)window.speechSynthesis.cancel();
+ let r;try{r=new SpeechRecognitionClass()}catch(e){voiceStatus('Speech recognition could not initialize. Try typing.','error');return;}
+ const token=++voiceSession.token;voiceSession.active=true;voiceSession.recognition=r;voiceControls(true);
+ let finalText='',errorText='';const current=()=>voiceSession.active&&voiceSession.token===token;
+ r.lang='en-US';r.continuous=false;r.interimResults=true;r.maxAlternatives=1;
+ r.onstart=()=>{if(current())voiceStatus('Listening… say one command.','listening')};
+ r.onresult=e=>{if(!current())return;let preview='';for(let i=0;i<e.results.length;i++){const result=e.results[i];preview+=result[0].transcript+' ';if(result.isFinal)finalText=result[0].transcript;}if(preview)$('voiceTranscript').textContent=preview.trim();};
+ r.onerror=e=>{if(!current())return;const errors={'not-allowed':'Microphone permission denied. Allow it in Chrome or type a command.','service-not-allowed':'Speech recognition service unavailable. Type a command.','no-speech':'No speech detected. Try again.','audio-capture':'No microphone available. Connect a microphone or type.','network':'Speech service network error. Use typed commands.'};errorText=errors[e.error]||'Speech recognition stopped. Try a typed command.';finalText='';voiceStatus(errorText,'error');};
+ r.onend=()=>{if(!current())return;voiceSession.active=false;voiceSession.recognition=null;voiceControls(false);if(finalText&&!errorText){voiceStatus('Command received · microphone off.');respondToCommand(finalText);}else voiceStatus(errorText||'No command received · microphone off.',errorText?'error':'');};
+ try{voiceStatus('Requesting microphone access…','listening');r.start()}catch(e){stopVoice();voiceStatus('Could not start the microphone. Try again or type a command.','error');}
+}
+$('startVoice').onclick=startVoice;$('cancelVoice').onclick=()=>stopVoice('Listening canceled · microphone off.');
+$('voiceForm').onsubmit=e=>{e.preventDefault();const value=$('typedVoice').value.trim();if(value){submitCommand(value);$('typedVoice').value='';}};
+document.querySelectorAll('[data-command]').forEach(b=>b.onclick=()=>submitCommand(b.dataset.command));
+$('speakReplies').onchange=e=>{if(!e.target.checked&&window.speechSynthesis)window.speechSynthesis.cancel()};
+if(!SpeechRecognitionClass){voiceControls(false);voiceStatus('Microphone recognition unavailable in this browser. Typed commands still work.','error');}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stopVoice('Microphone off · page hidden.',true);});
+window.addEventListener('pagehide',()=>stopVoice('Microphone off.',true));
 let lastTime=0;updateSim(0,0);$('spinToggle').onchange=e=>spin=e.target.checked;$('dataToggle').onchange=e=>showData=e.target.checked;$('labelToggle').onchange=e=>showLabels=e.target.checked;
 try{
 const T=THREE, scene=new T.Scene(), renderer=new T.WebGLRenderer({antialias:true,alpha:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setClearColor(0,0);renderer.outputColorSpace=T.SRGBColorSpace;renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.28;renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;sceneEl.insertBefore(renderer.domElement,$('labels'));const cam=new T.PerspectiveCamera(37,1,.1,80);
