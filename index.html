@@ -6,9 +6,11 @@
 .sim{border-top:1px solid var(--line);padding:20px 16px;background:#111a21}.sim h2{font-size:16px;margin:0}.simhead{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.sim-status{color:var(--accent);font-size:11px}.simgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}.sim h3{font-size:12px;color:var(--muted);margin:0 0 8px}.targetpad{height:152px;border:1px solid #38505b;background:linear-gradient(90deg,transparent 49.7%,#3f555e 50%,transparent 50.3%),linear-gradient(transparent 49.7%,#3f555e 50%,transparent 50.3%),#0d161e;position:relative;border-radius:8px;cursor:crosshair;touch-action:none}.targetpad:focus-visible{outline:2px solid var(--accent)}.targetdot,.actualdot{position:absolute;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none}.targetdot{width:16px;height:16px;border:2px solid #77e9d9;background:#254542}.actualdot{width:8px;height:8px;background:#e8b678}.simlegend{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:10px;margin-top:6px}.sim label{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:5px}.sim input[type=range]{width:100%;accent-color:var(--accent);margin:0 0 12px}.simbuttons{display:flex;flex-wrap:wrap;gap:7px;margin-top:9px}.simbuttons button{background:#172832;border:1px solid #38505b;border-radius:6px;padding:7px 10px;font-size:11px}.simbuttons button.active{background:#254542;color:var(--accent)}.telemetry{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}.telemetry div{background:#0d161e;border:1px solid #293746;border-radius:8px;padding:9px}.telemetry span{font-size:10px;color:var(--muted);display:block}.telemetry b{display:block;margin-top:4px;font-size:15px;font-variant-numeric:tabular-nums}.simnote{font-size:11px;color:var(--muted);line-height:1.5;margin:12px 0 0}.simlink{color:var(--accent);font-size:12px}.sim .warning{color:#e8b678}@media(max-width:600px){.simgrid{grid-template-columns:1fr}.telemetry b{font-size:13px}}
 
 html{scroll-behavior:smooth}.layout{grid-template-columns:minmax(0,1fr) 365px;align-items:start}.labnav{grid-column:1/-1;display:flex;gap:5px;flex-wrap:wrap;padding:6px;background:#131c24;border:1px solid var(--line);border-radius:10px}.labnav button{flex:1;min-width:123px;background:none;border:1px solid transparent;padding:11px 12px;border-radius:7px;font-size:13px;color:var(--muted)}.labnav button[aria-selected=true]{color:var(--accent);background:#244442;border-color:#426e66}.labnav button:focus-visible{outline:2px solid var(--accent)}.lab-side{min-width:0;min-height:260px}.lab-side [hidden]{display:none!important}.inspector{padding:18px 15px}.inspector h3{font-size:13px;margin:0 0 10px;color:#c4d1d9}.inspector label{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin:0 0 5px}.inspector input[type=range]{width:100%;accent-color:var(--accent);margin:0 0 20px}.live-strip{padding:15px 16px;border-top:1px solid var(--line);background:#111a21}.live-strip h2{font-size:14px;margin:0}.targetpad{height:235px;margin-top:8px}.diagline{display:flex;flex-direction:column;gap:4px;border-top:1px solid var(--line);font-size:12px;padding:13px 0;margin-top:6px}.diagline span{color:var(--muted)}.diagline strong{font-weight:600}.ai-inspector .flowhead{align-items:flex-start;flex-direction:column}.ai-inspector .diagram{flex-direction:column;align-items:stretch;gap:6px}.ai-inspector .arr{text-align:center;transform:rotate(90deg);line-height:18px}.ai-inspector .node{min-height:54px}.ai-inspector .flowhead h2{font-size:16px}.side button:disabled,.workspace button:disabled,.inspector input:disabled{opacity:.45;cursor:not-allowed}.labnav button:hover{border-color:#426e66}.scene{height:470px}@media(max-width:800px){.layout{grid-template-columns:1fr}.scene{height:355px}.labnav button{min-width:95px;padding:8px;font-size:12px}.lab-side{min-height:0}.targetpad{height:180px}}
+
+.vision-actions{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}.vision-actions button{padding:9px 12px;border-radius:7px;border:1px solid #426e66;background:#254542;color:var(--accent);font-size:12px}.vision-actions button.stop{border-color:#63514a;background:#2d2525;color:#eab99b}.vision-actions button:disabled{opacity:.45;cursor:not-allowed}.camstatus{color:var(--muted);font-size:12px;line-height:1.5;margin:0 0 10px;min-height:18px}.cam-stage{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:8px;background:#0b1017;border:1px solid var(--line)}.cam-stage video,.cam-stage canvas{position:absolute;width:100%;height:100%;inset:0;object-fit:contain}.cam-stage video{transform:scaleX(-1)}.cam-stage canvas{pointer-events:none}.camstats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:10px 0}.camstats div{padding:8px;background:#0f161d;border:1px solid var(--line);border-radius:7px}.camstats span{font-size:10px;color:var(--muted);display:block}.camstats b{font-size:14px;font-variant-numeric:tabular-nums;display:block;margin-top:4px}.vision-privacy{font-size:11px;color:var(--muted);line-height:1.55;margin:12px 0 0}.inspector [hidden]{display:none!important}
 </style></head><body>
-<header><div class="brand"><span class="mark"></span><div><strong>NOVA</strong><small>ROBOTICS SYSTEMS LAB</small></div></div><div class="status"><span class="dot"></span> Virtual prototype · v0.3</div></header>
-<main class="layout"><div class="intro"><div><h1>Inside NOVA.</h1><p>Explore the robot, test its virtual hardware, and inspect the proposed AI architecture.</p></div></div>
+<header><div class="brand"><span class="mark"></span><div><strong>NOVA</strong><small>ROBOTICS SYSTEMS LAB</small></div></div><div class="status"><span class="dot"></span> Virtual prototype · v0.4</div></header>
+<main class="layout"><div class="intro"><div><h1>Inside NOVA.</h1><p>Explore NOVA, test virtual hardware, and guide its head with live camera input.</p></div></div>
 <nav class="labnav" aria-label="NOVA lab sections" role="tablist">
 <button role="tab" id="tab-architecture" aria-controls="architecture-panel" aria-selected="true" data-panel="architecture">3D architecture</button>
 <button role="tab" id="tab-motion" aria-controls="motion-panel" aria-selected="false" data-panel="motion" tabindex="-1">Motion control</button>
@@ -22,8 +24,8 @@ html{scroll-behavior:smooth}.layout{grid-template-columns:minmax(0,1fr) 365px;al
 <section id="architecture-panel" role="tabpanel" aria-labelledby="tab-architecture"><div class="side-head"><h2>System components</h2></div><div class="items" id="items"></div><div class="detail" id="detail" aria-live="polite"></div></section>
 <section id="motion-panel" role="tabpanel" aria-labelledby="tab-motion" hidden><div class="side-head"><h2>Virtual hardware · Motion control</h2></div><div class="inspector"><h3>Manual servo commands</h3><label for="panInput">Pan <output id="panCmd">0°</output></label><input id="panInput" type="range" min="-60" max="60" value="0" step="1"><label for="tiltInput">Tilt <output id="tiltCmd">0°</output></label><input id="tiltInput" type="range" min="-25" max="25" value="0" step="1"><label for="speedInput">Servo rate <output id="speedRead">90°/s</output></label><input id="speedInput" type="range" min="15" max="180" step="15" value="90"><div class="simbuttons"><button id="centerHead">Center head</button></div>
 <p class="simnote">Pan and tilt setpoints travel to an illustrative, software-simulated ESP32 controller. Speed limits the rate of change of each axis.</p></div></section>
-<section id="vision-panel" role="tabpanel" aria-labelledby="tab-vision" hidden><div class="side-head"><h2>Computer vision · Simulated input</h2></div><div class="inspector"><h3>Simulated target — click or drag</h3><div class="targetpad" id="targetPad" role="group" tabindex="0" aria-label="Virtual target. Use arrow keys to move target."><span class="targetdot" id="targetDot"></span><span class="actualdot" id="actualDot"></span></div><div class="simlegend"><span>○ Target command</span><span>● Actual virtual servo</span></div><p class="simnote">Move the target to command the robot head. The teal marker represents the setpoint; the amber marker is the simulated feedback. Real webcam face detection is a planned milestone; the camera is not accessed here.</p></div></section>
-<section id="ai-panel" role="tabpanel" aria-labelledby="tab-ai" hidden><div class="inspector ai-inspector"><div class="flowhead"><h2>AI processing architecture</h2><div class="seg" id="modes"><button data-mode="local" class="active">Local AI</button><button data-mode="hybrid">Hybrid AI</button></div></div><div class="diagram" id="diagram"></div><p class="foot" id="flowNote"></p><p class="simnote">This diagram describes a planned architecture. No neural network inference or cloud AI request is executed in this demo.</p></div></section>
+<section id="vision-panel" role="tabpanel" aria-labelledby="tab-vision" hidden><div class="side-head"><h2>Computer vision</h2></div><div class="inspector"><div class="vision-actions"><button id="startCamera">Start face tracking</button><button id="stopCamera" class="stop" disabled>Stop camera</button></div><p id="cameraStatus" class="camstatus" role="status">Camera off · simulated target ready.</p><div id="cameraLive" hidden><div class="cam-stage" id="cameraStage"><video id="cameraFeed" autoplay muted playsinline></video><canvas id="faceOverlay" aria-label="Face detection overlay"></canvas></div><div class="camstats"><div><span>Face confidence</span><b id="faceConfidence">—</b></div><div><span>Inference latency</span><b id="detectLatency">—</b></div></div></div><div id="virtualTarget"><h3>Simulated target — click or drag</h3><div class="targetpad" id="targetPad" role="group" tabindex="0" aria-label="Virtual target. Use arrow keys to move target."><span class="targetdot" id="targetDot"></span><span class="actualdot" id="actualDot"></span></div><div class="simlegend"><span>○ Target command</span><span>● Actual virtual servo</span></div><p class="simnote">Move the target to command the robot head. Teal is the setpoint; amber is simulated feedback.</p></div><p class="vision-privacy">Camera access requires your permission. Face detection runs in this browser via MediaPipe; the app does not record or upload your video. The model and runtime load from external servers. Camera stops when you leave this tab or hide the page. Webcam angles are illustrative, not calibrated.</p></div></section>
+<section id="ai-panel" role="tabpanel" aria-labelledby="tab-ai" hidden><div class="inspector ai-inspector"><div class="flowhead"><h2>AI processing architecture</h2><div class="seg" id="modes"><button data-mode="local" class="active">Local AI</button><button data-mode="hybrid">Hybrid AI</button></div></div><div class="diagram" id="diagram"></div><p class="foot" id="flowNote"></p><p class="simnote">This diagram describes a planned architecture. The webcam face detector runs locally on this computer. The proposed Jetson and cloud assistant pathways remain conceptual.</p></div></section>
 <section id="diagnostics-panel" role="tabpanel" aria-labelledby="tab-diagnostics" hidden><div class="side-head"><h2>System diagnostics</h2></div><div class="inspector"><h3>Virtual ESP32 communication</h3><p class="simnote">Disconnect the simulated link while the head is moving. The virtual servos hold their last position. Reconnect to enable new commands.</p><div class="simbuttons"><button id="linkToggle">Disconnect virtual link</button></div><div class="diagline"><span>Command range</span><strong>Pan ±60° · Tilt ±25°</strong></div><div class="diagline"><span>Hardware connected</span><strong>No · Software simulation</strong></div><div class="diagline"><span>Feedback</span><strong>Simulated angle and error</strong></div><p class="simnote">Connection testing here does not validate a physical robot's fail-safe behavior.</p></div></section></aside>
 </main>
 <script>console.warn('Scripts "build/three.js" and "build/three.min.js" are deprecated with r150+, and will be removed with r160. Please use ES Modules or alternatives: https://threejs.org/docs/index.html#manual/en/introduction/Installation'),
@@ -45,8 +47,9 @@ const parts=[
 {id:'power',name:'Power & cooling',sub:'Base and heat management',color:'#ed9885',desc:'A proposed base houses power distribution and a cooling path. Power supply, wiring, physical layout and thermal capacity need validation before fabrication.',spec:['Status','Concept only']}
 ];
 const $=id=>document.getElementById(id), sceneEl=$('scene');
+const cameraSession={active:false,generation:0,stream:null,detector:null,raf:0};
 const labTabs=[...document.querySelectorAll('[data-panel]')];
-function openPanel(name){for(const b of labTabs){const on=b.dataset.panel===name;b.setAttribute('aria-selected',String(on));b.tabIndex=on?0:-1;$(b.dataset.panel+'-panel').hidden=!on;}}
+function openPanel(name){if(name!=='vision' && cameraSession.active)stopCamera('Camera off · simulated target ready.');for(const b of labTabs){const on=b.dataset.panel===name;b.setAttribute('aria-selected',String(on));b.tabIndex=on?0:-1;$(b.dataset.panel+'-panel').hidden=!on;}}
 labTabs.forEach((b,i)=>{b.onclick=()=>openPanel(b.dataset.panel);b.onkeydown=e=>{let n=e.key==='ArrowRight'?(i+1)%labTabs.length:e.key==='ArrowLeft'?(i+labTabs.length-1)%labTabs.length:e.key==='Home'?0:e.key==='End'?labTabs.length-1:null;if(n!==null){e.preventDefault();labTabs[n].focus();openPanel(labTabs[n].dataset.panel);}}});
 
 let selected='jetson', view='assembled', mode='local', play=false, spin=false, showData=true, showLabels=false;
@@ -61,7 +64,7 @@ const sim={pan:0,tilt:0,goalPan:0,goalTilt:0,rate:90,online:true};
 function advanceAxis(actual,goal,rate,dt){return actual+clamp(goal-actual,-rate*dt,rate*dt)}
 function command(p,t){sim.goalPan=clamp(Math.round(p),-60,60);sim.goalTilt=clamp(Math.round(t),-25,25)}
 function sweep(on){play=on;$('motion').classList.toggle('active',on);$('motion').textContent=on?'Stop sweep':'Sweep demo'}
-$('motion').onclick=()=>{if(sim.online)sweep(!play)};
+$('motion').onclick=()=>{if(cameraSession.active)stopCamera('Camera off · sweep demo selected.');if(sim.online)sweep(!play)};
 function manual(p,t){if(!sim.online)return;sweep(false);command(p,t)}
 $('panInput').oninput=e=>manual(+e.target.value,sim.goalTilt);
 $('tiltInput').oninput=e=>manual(sim.goalPan,+e.target.value);
@@ -74,7 +77,98 @@ pad.onpointerdown=e=>{pad.setPointerCapture(e.pointerId);targetAt(e)};
 pad.onpointermove=e=>{if(pad.hasPointerCapture(e.pointerId))targetAt(e)};
 pad.onkeydown=e=>{let delta={ArrowLeft:[-5,0],ArrowRight:[5,0],ArrowUp:[0,5],ArrowDown:[0,-5]}[e.key];if(delta){e.preventDefault();manual(sim.goalPan+delta[0],sim.goalTilt+delta[1])}};
 function plotPoint(el,p,t){el.style.left=(50+p/120*100)+'%';el.style.top=(50-t/50*100)+'%'}
-function updateSim(t,dt){if(play&&sim.online)command(Math.sin(t*1.2)*48,Math.sin(t*1.6)*20);if(sim.online){sim.pan=advanceAxis(sim.pan,sim.goalPan,sim.rate,dt);sim.tilt=advanceAxis(sim.tilt,sim.goalTilt,sim.rate,dt)}$('panInput').value=sim.goalPan;$('tiltInput').value=sim.goalTilt;$('panCmd').textContent=sim.goalPan+'°';$('tiltCmd').textContent=sim.goalTilt+'°';$('speedRead').textContent=sim.rate+'°/s';$('panActual').textContent=sim.pan.toFixed(1)+'°';$('tiltActual').textContent=sim.tilt.toFixed(1)+'°';$('errActual').textContent=Math.hypot(sim.goalPan-sim.pan,sim.goalTilt-sim.tilt).toFixed(1)+'°';plotPoint($('targetDot'),sim.goalPan,sim.goalTilt);plotPoint($('actualDot'),sim.pan,sim.tilt)}
+function updateSim(t,dt){if(play&&sim.online)command(Math.sin(t*1.2)*48,Math.sin(t*1.6)*20);if(sim.online){sim.pan=advanceAxis(sim.pan,sim.goalPan,sim.rate,dt);sim.tilt=advanceAxis(sim.tilt,sim.goalTilt,sim.rate,dt)}$('panInput').value=sim.goalPan;$('tiltInput').value=sim.goalTilt;$('panCmd').textContent=Number(sim.goalPan.toFixed(1))+'°';$('tiltCmd').textContent=Number(sim.goalTilt.toFixed(1))+'°';$('speedRead').textContent=sim.rate+'°/s';$('panActual').textContent=sim.pan.toFixed(1)+'°';$('tiltActual').textContent=sim.tilt.toFixed(1)+'°';$('errActual').textContent=Math.hypot(sim.goalPan-sim.pan,sim.goalTilt-sim.tilt).toFixed(1)+'°';plotPoint($('targetDot'),sim.goalPan,sim.goalTilt);plotPoint($('actualDot'),sim.pan,sim.tilt)}
+
+// Webcam vision: a real local face detector driving the simulated motion loop.
+const VISION_CDN='https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.32';
+const FACE_MODEL='https://storage.googleapis.com/mediapipe-models/face_detector/blaze_face_short_range/float16/1/blaze_face_short_range.tflite';
+const cvVideo=$('cameraFeed'), cvCanvas=$('faceOverlay'), cvContext=cvCanvas.getContext('2d');
+function setCameraStatus(message){if($('cameraStatus').textContent!==message)$('cameraStatus').textContent=message}
+function setCameraUI(on){$('startCamera').disabled=on;$('stopCamera').disabled=!on;$('cameraLive').hidden=!on;$('virtualTarget').hidden=on;}
+function releaseStream(stream){if(stream)for(const track of stream.getTracks())track.stop()}
+function closeDetector(detector){if(detector)try{detector.close()}catch(e){console.warn('Detector cleanup:',e)}}
+function holdHead(){sim.goalPan=sim.pan;sim.goalTilt=sim.tilt}
+function stopCamera(message='Camera off · simulated target ready.'){
+ const wasActive=cameraSession.active;cameraSession.active=false;cameraSession.generation++;
+ cancelAnimationFrame(cameraSession.raf);cameraSession.raf=0;
+ releaseStream(cameraSession.stream);cameraSession.stream=null;
+ cvVideo.pause();cvVideo.srcObject=null;closeDetector(cameraSession.detector);cameraSession.detector=null;
+ if(cvContext)cvContext.clearRect(0,0,cvCanvas.width,cvCanvas.height);
+ $('faceConfidence').textContent='—';$('detectLatency').textContent='—';setCameraUI(false);
+ if(wasActive)holdHead();
+ setCameraStatus(message);
+}
+// Coordinates are mirrored to match the selfie preview.
+function faceCommand(box,w,h){
+ const x=clamp(1-(box.originX+box.width/2)/w,0,1);
+ const y=clamp((box.originY+box.height/2)/h,0,1);
+ const normX=(x-.5)*2,normY=(.5-y)*2;
+ const deadzone=v=>Math.abs(v)<.055?0:v;
+ return {pan:deadzone(normX)*60,tilt:deadzone(normY)*25};
+}
+function chooseFace(detections){
+ return detections.filter(d=>d.boundingBox&&d.boundingBox.width>0&&d.boundingBox.height>0)
+ .reduce((best,d)=>!best||d.boundingBox.width*d.boundingBox.height>best.boundingBox.width*best.boundingBox.height?d:best,null);
+}
+function drawFace(box,w,h){
+ if(!cvContext)return;if(cvCanvas.width!==w||cvCanvas.height!==h){cvCanvas.width=w;cvCanvas.height=h;}
+ cvContext.clearRect(0,0,w,h);if(!box)return;
+ const left=w-box.originX-box.width,y=box.originY,scale=Math.max(2,w/200);
+ cvContext.strokeStyle='#77e9d9';cvContext.lineWidth=scale;cvContext.strokeRect(left,y,box.width,box.height);
+ cvContext.beginPath();cvContext.arc(left+box.width/2,y+box.height/2,scale*2,0,Math.PI*2);cvContext.fillStyle='#77e9d9';cvContext.fill();
+}
+async function startCamera(){
+ if(cameraSession.active)return;
+ if(!window.isSecureContext||!navigator.mediaDevices?.getUserMedia){setCameraStatus('Camera unavailable. Open the HTTPS GitHub Pages website in a supported browser.');return;}
+ if(!sim.online){setCameraStatus('Reconnect the virtual link in Diagnostics before tracking.');return;}
+ if(!cvContext){setCameraStatus('Camera overlay is unavailable in this browser. Use the simulated target.');return;}
+ sweep(false);holdHead();cameraSession.active=true;const token=++cameraSession.generation;setCameraUI(true);
+ setCameraStatus('Waiting for camera permission…');
+ const current=()=>cameraSession.active&&cameraSession.generation===token;
+ try{
+  const stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'user',width:{ideal:640},height:{ideal:480}},audio:false});
+  if(!current()){releaseStream(stream);return;}
+  cameraSession.stream=stream;cvVideo.srcObject=stream;
+  stream.getVideoTracks().forEach(track=>track.addEventListener('ended',()=>{if(current())stopCamera('Camera disconnected · simulated target ready.');}));
+  await cvVideo.play();if(!current())return;
+  $('cameraStage').style.aspectRatio=cvVideo.videoWidth+'/'+cvVideo.videoHeight;
+  setCameraStatus('Loading the face detection model…');
+  const vision=await import(VISION_CDN+'/vision_bundle.mjs');if(!current())return;
+  const files=await vision.FilesetResolver.forVisionTasks(VISION_CDN+'/wasm');if(!current())return;
+  const detector=await vision.FaceDetector.createFromOptions(files,{baseOptions:{modelAssetPath:FACE_MODEL,delegate:'CPU'},runningMode:'VIDEO',minDetectionConfidence:.55,minSuppressionThreshold:.3});
+  if(!current()){closeDetector(detector);return;}
+  cameraSession.detector=detector;let lastFrame=-1,lastRun=-Infinity,lastSeen=performance.now(),filteredPan=sim.pan,filteredTilt=sim.tilt,lost=false;
+  setCameraStatus('Camera on · searching for a face…');
+  function detect(now){
+   if(!current())return;
+   try{
+    if(cvVideo.readyState>=2&&cvVideo.currentTime!==lastFrame&&now-lastRun>=80){
+     lastFrame=cvVideo.currentTime;lastRun=now;const started=performance.now();
+     const result=detector.detectForVideo(cvVideo,started);
+     $('detectLatency').textContent=(performance.now()-started).toFixed(1)+' ms';
+     const face=chooseFace(result.detections||[]),w=cvVideo.videoWidth,h=cvVideo.videoHeight;
+     if(face&&w&&h){
+      lastSeen=now;lost=false;drawFace(face.boundingBox,w,h);
+      const confidence=face.categories?.[0]?.score;$('faceConfidence').textContent=Number.isFinite(confidence)?Math.round(confidence*100)+'%':'—';
+      const target=faceCommand(face.boundingBox,w,h);
+      filteredPan+=.28*(target.pan-filteredPan);filteredTilt+=.28*(target.tilt-filteredTilt);
+      if(sim.online)command(filteredPan,filteredTilt);
+      setCameraStatus('Face detected · tracking '+(result.detections.length>1?'largest face':'one face')+'.');
+     }else{
+      drawFace(null,w,h);$('faceConfidence').textContent='—';
+      if(now-lastSeen>300&&!lost){holdHead();filteredPan=sim.pan;filteredTilt=sim.tilt;lost=true;}
+      setCameraStatus('No face detected · holding position.');
+     }
+    }else if(now-lastRun>600&&!lost){holdHead();lost=true;filteredPan=sim.pan;filteredTilt=sim.tilt;setCameraStatus('Waiting for camera frames · holding position.');}
+    cameraSession.raf=requestAnimationFrame(detect);
+   }catch(e){console.error(e);stopCamera('Face detection failed. Try again or use the simulated target.');}
+  }
+  cameraSession.raf=requestAnimationFrame(detect);
+ }catch(e){if(!current())return;console.warn(e);let reason=e.name==='NotAllowedError'?'Camera permission denied. Allow it in browser settings and retry.':e.name==='NotFoundError'?'No camera found. Connect a webcam or use the simulated target.':e.name==='NotReadableError'?'Camera is busy or unavailable. Close other camera apps and retry.':'Unable to load camera or face detection model. Check your internet connection and retry.';stopCamera(reason);}
+}
+$('startCamera').onclick=startCamera;$('stopCamera').onclick=()=>stopCamera();
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&cameraSession.active)stopCamera('Camera stopped because the page was hidden.');});
+window.addEventListener('pagehide',()=>{if(cameraSession.active)stopCamera();});
 let lastTime=0;updateSim(0,0);$('spinToggle').onchange=e=>spin=e.target.checked;$('dataToggle').onchange=e=>showData=e.target.checked;$('labelToggle').onchange=e=>showLabels=e.target.checked;
 try{
 const T=THREE, scene=new T.Scene(), renderer=new T.WebGLRenderer({antialias:true,alpha:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setClearColor(0,0);renderer.outputColorSpace=T.SRGBColorSpace;renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.28;renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;sceneEl.insertBefore(renderer.domElement,$('labels'));const cam=new T.PerspectiveCamera(37,1,.1,80);

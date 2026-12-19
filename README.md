@@ -1,8 +1,8 @@
 # NOVA Robotics Lab
 
-NOVA is my personal robotics project exploring the architecture of a desktop AI companion through an interactive 3D visualization and a software-simulated motion controller.
+NOVA is my personal robotics project exploring the architecture of a desktop AI companion through an interactive 3D visualization and a software-simulated motion controller with browser-based face detection.
 
-[**Launch NOVA Robotics Lab (v0.3)**](https://estebansito1.github.io/NOVA-Robotics-Lab/)
+[**Launch NOVA Robotics Lab (v0.4)**](https://estebansito1.github.io/NOVA-Robotics-Lab/)
 
 [![NOVA 3D concept preview](nova-preview.jpg)](https://estebansito1.github.io/NOVA-Robotics-Lab/)
 
@@ -10,7 +10,7 @@ NOVA is my personal robotics project exploring the architecture of a desktop AI 
 
 - **3D architecture:** Rotate, zoom, inspect components, and switch between assembled, cutaway and exploded views.
 - **Virtual hardware and motion control:** Command two virtual servo axes and adjust the simulated speed.
-- **Computer vision:** Move a simulated target to guide the robot head; real webcam integration is planned.
+- **Computer vision:** Start webcam face tracking to drive the virtual head with real face positions, or use the simulated target fallback.
 - **AI processing:** Explore proposed local and hybrid processing architectures.
 - **Diagnostics:** Monitor simulated angles and tracking error; test virtual connection loss and recovery.
 
@@ -26,10 +26,10 @@ NOVA is my personal robotics project exploring the architecture of a desktop AI 
 
 ## Technologies
 
-HTML, CSS, JavaScript, Three.js and GitHub Pages.
+HTML, CSS, JavaScript, Three.js, MediaPipe Face Detector (BlazeFace) and GitHub Pages.
 
 ## Project status
 
-**Virtual prototype v0.3.** The browser demo implements software-simulated motion, not a physical robot. Hardware integration, actual camera tracking, AI inference and physical validation remain planned. The preview image shows the original 3D concept.
+**Virtual prototype v0.4.** The browser demo implements software-simulated motion, not a physical robot. Webcam face-detection inference runs locally in the browser; physical hardware integration, calibrated motion, voice interaction, general AI inference and physical validation remain planned. Camera frames are not recorded or uploaded by the app. The detector runtime and model require internet access for loading. The preview image shows the original 3D concept.
 
 **Author:** Esteban Naranjo
