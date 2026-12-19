@@ -1,23 +1,18 @@
-[README.md](https://github.com/user-attachments/files/36596383/README.md)
 # NOVA Robotics Lab
 
-NOVA is a personal robotics project exploring the architecture of a desktop AI companion through an interactive 3D concept prototype.
+NOVA is my personal robotics project exploring the architecture of a desktop AI companion through an interactive 3D visualization and a software-simulated motion controller.
 
-## Interactive Demos
+[**Launch NOVA Robotics Lab (v0.3)**](https://estebansito1.github.io/NOVA-Robotics-Lab/)
 
-[**Launch NOVA Virtual Robotics Lab (v0.2)**](https://estebansito1.github.io/NOVA-Robotics-Lab/virtual.html)
+[![NOVA 3D concept preview](nova-preview.jpg)](https://estebansito1.github.io/NOVA-Robotics-Lab/)
 
-[Original 3D Concept (v0.1)](https://estebansito1.github.io/NOVA-Robotics-Lab/)
+## Interactive lab
 
-[![NOVA Robotics Lab](nova-preview.jpg)](https://estebansito1.github.io/NOVA-Robotics-Lab/virtual.html)
-
-## Interactive features
-
-- Rotate and zoom the 3D robot.
-- Explore assembled, cutaway and exploded views.
-- Select individual system components and inspect their roles.
-- Demonstrate conceptual pan/tilt head motion.
-- Explore local and hybrid AI processing architectures.
+- **3D architecture:** Rotate, zoom, inspect components, and switch between assembled, cutaway and exploded views.
+- **Virtual hardware and motion control:** Command two virtual servo axes and adjust the simulated speed.
+- **Computer vision:** Move a simulated target to guide the robot head; real webcam integration is planned.
+- **AI processing:** Explore proposed local and hybrid processing architectures.
+- **Diagnostics:** Monitor simulated angles and tracking error; test virtual connection loss and recovery.
 
 ## Planned hardware
 
@@ -35,6 +30,6 @@ HTML, CSS, JavaScript, Three.js and GitHub Pages.
 
 ## Project status
 
-**Concept prototype v0.1.** The 3D visualization illustrates the proposed system design. Hardware integration, physical fabrication and AI inference are planned, not demonstrated by the current website.
+**Virtual prototype v0.3.** The browser demo implements software-simulated motion, not a physical robot. Hardware integration, actual camera tracking, AI inference and physical validation remain planned. The preview image shows the original 3D concept.
 
 **Author:** Esteban Naranjo
